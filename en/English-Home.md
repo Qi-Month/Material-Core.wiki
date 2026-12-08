@@ -1,6 +1,6 @@
 # Material Core
 
-[中文](../zh/Chinese-Home)
+[中文](Chinese-Home)
 
 A material definition library. Declare a material, and its items, blocks, fluids, models, loot tables, tags and language entries are derived from its kinds and types.
 
