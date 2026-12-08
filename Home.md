@@ -6,5 +6,5 @@ A material definition library. Declare a material, and its items, blocks, fluids
 
 ## 文档 / Documentation
 
-- [中文](Chinese-Home) -- 中文文档
-- [English](English-Home) -- English documentation
+- [中文](zh/Chinese-Home) -- 中文文档
+- [English](en/English-Home) -- English documentation
