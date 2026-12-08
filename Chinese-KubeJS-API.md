@@ -152,4 +152,4 @@ startup 事件组, 名称固定为 `MaterialEvents`.
 | `MaterialTypes.of(IMaterialKind, String)`                                           | `MaterialTypeBuilder` |
 | `MaterialTypes.item(String)` / `block(String)` / `fluid(String)` / `slurry(String)` | `MaterialTypeBuilder` |
 
-builder 的字段与方法见 [种类与类型参考](../materials/Types).
+builder 的字段与方法见 [种类与类型参考](Chinese-Types).

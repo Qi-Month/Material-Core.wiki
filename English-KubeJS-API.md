@@ -152,4 +152,4 @@ Creating an instance:
 | `MaterialTypes.of(IMaterialKind, String)`                                           | `MaterialTypeBuilder` |
 | `MaterialTypes.item(String)` / `block(String)` / `fluid(String)` / `slurry(String)` | `MaterialTypeBuilder` |
 
-Builder fields and methods are in the [kinds and types reference](../materials/Types).
+Builder fields and methods are in the [kinds and types reference](English-Types).

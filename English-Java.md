@@ -89,7 +89,7 @@ public final IMaterialType FOIL = MaterialTypes.item("foil")
 		.build();
 ```
 
-Fields and methods are in the [kinds and types reference](../materials/Types). `build()` returns an `IMaterialType` instance that can be passed to `material.type(...)` or used as a candidate for `MaterialTypes.byId`.
+Fields and methods are in the [kinds and types reference](English-Types). `build()` returns an `IMaterialType` instance that can be passed to `material.type(...)` or used as a candidate for `MaterialTypes.byId`.
 
 ## 7. Custom kind
 

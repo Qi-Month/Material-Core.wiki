@@ -51,7 +51,7 @@ event.register("bronze")
 	.molten()
 ```
 
-完整列表见 [API 参考](KubeJS-API), 命名模式与贴图层见 [种类与类型参考](../materials/Types).
+完整列表见 [API 参考](Chinese-KubeJS-API), 命名模式与贴图层见 [种类与类型参考](Chinese-Types).
 
 带 overlay 的类型可传布尔参数关闭高光层:
 
@@ -123,7 +123,7 @@ event.register("chromium").destroy(6.0, 8.0)
 
 **产物没有出现在创造模式.** 先确认启动日志有 `Registered N materials`. 没有记录说明事件未触发, 检查脚本位置; 有记录但数量不符, 检查材料 ID 是否重复, 同 ID 时后定义者被丢弃并记录 error.
 
-**物品显示缺失贴图.** 贴图路径与层名不匹配, 对照 [种类与类型参考](../materials/Types) 的贴图层表.
+**物品显示缺失贴图.** 贴图路径与层名不匹配, 对照 [种类与类型参考](Chinese-Types) 的贴图层表.
 
 **产物方法报找不到函数.** 产物方法定义在 `MaterialDefinition` 上, 由 `register` 或 `create` 返回; `setNamespace` 与 `setCreativeTab` 返回事件对象.
 

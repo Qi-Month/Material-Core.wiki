@@ -72,6 +72,6 @@ The textures themselves are greyscale. Materials that do not override textures u
 
 ## 10. Textures
 
-Textures are not part of the generated resource pack and must be provided by the namespace the material names. See section 4 of the [kinds and types reference](Types) for the path rules.
+Textures are not part of the generated resource pack and must be provided by the namespace the material names. See section 4 of the [kinds and types reference](English-Types) for the path rules.
 
 When a material never calls `textures(String)`, the texture namespace is this mod, `material_core`.

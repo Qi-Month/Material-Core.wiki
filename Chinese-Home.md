@@ -1,6 +1,6 @@
 # Material Core
 
-[English](../en/Home)
+[English](English-Home)
 
 材料定义库. 声明一种材料, 由种类与类型推导出它的物品, 方块, 流体, 模型, 掉落表, 标签与语言条目.
 
@@ -8,12 +8,12 @@
 
 ## 文档
 
-- [Maven 依赖](setup/Maven) -- 在构建脚本中引入本库
-- [KubeJS 集成](kubejs/KubeJS) -- 脚本侧的注册流程, 贴图路径与常见问题
-- [KubeJS API 参考](kubejs/KubeJS-API) -- 事件对象, 材料方法, 挖掘等级与类型对应关系
-- [Java 集成](java/Java) -- Java 侧的声明与查询, 自定义种类与类型
-- [种类与类型参考](materials/Types) -- 内置种类, 内置类型的命名模式, 贴图层与标签
-- [资源与着色](materials/Assets) -- 模型, blockstate, 掉落表, 标签, 语言与客户端着色
+- [Maven 依赖](Chinese-Maven) -- 在构建脚本中引入本库
+- [KubeJS 集成](Chinese-KubeJS) -- 脚本侧的注册流程, 贴图路径与常见问题
+- [KubeJS API 参考](Chinese-KubeJS-API) -- 事件对象, 材料方法, 挖掘等级与类型对应关系
+- [Java 集成](Chinese-Java) -- Java 侧的声明与查询, 自定义种类与类型
+- [种类与类型参考](Chinese-Types) -- 内置种类, 内置类型的命名模式, 贴图层与标签
+- [资源与着色](Chinese-Assets) -- 模型, blockstate, 掉落表, 标签, 语言与客户端着色
 
 ## 入门
 
@@ -31,7 +31,7 @@ MaterialEvents.register((event) => {
 })
 ```
 
-产物注册为 `material_core:chromium_ingot`. 贴图缺失时物品显示缺失贴图, 路径规则见 [KubeJS 集成](kubejs/KubeJS).
+产物注册为 `material_core:chromium_ingot`. 贴图缺失时物品显示缺失贴图, 路径规则见 [KubeJS 集成](Chinese-KubeJS).
 
 ## 依赖
 

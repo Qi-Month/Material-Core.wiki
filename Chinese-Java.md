@@ -89,7 +89,7 @@ public final IMaterialType FOIL = MaterialTypes.item("foil")
 		.build();
 ```
 
-字段与方法见 [种类与类型参考](../materials/Types). `build()` 返回 `IMaterialType` 实例, 之后可直接用于 `material.type(...)` 或作为 `MaterialTypes.byId` 的候选.
+字段与方法见 [种类与类型参考](Chinese-Types). `build()` 返回 `IMaterialType` 实例, 之后可直接用于 `material.type(...)` 或作为 `MaterialTypes.byId` 的候选.
 
 ## 7. 自定义种类
 

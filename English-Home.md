@@ -1,6 +1,6 @@
 # Material Core
 
-[中文](../zh/Home)
+[中文](Chinese-Home)
 
 A material definition library. Declare a material, and its items, blocks, fluids, models, loot tables, tags and language entries are derived from its kinds and types.
 
@@ -8,12 +8,12 @@ A material only describes properties. Which registry a product goes into, which 
 
 ## Documentation
 
-- [Maven dependency](setup/Maven) -- Import this library in a build script
-- [KubeJS integration](kubejs/KubeJS) -- Script-side registration, texture paths and common issues
-- [KubeJS API reference](kubejs/KubeJS-API) -- Event object, material methods, mining levels and type mapping
-- [Java integration](java/Java) -- Declaration and lookup on the Java side, custom kinds and types
-- [Kinds and types reference](materials/Types) -- Built-in kinds, naming patterns, texture layers and tags
-- [Assets and tinting](materials/Assets) -- Models, blockstates, loot tables, tags, language and client tinting
+- [Maven dependency](English-Maven) -- Import this library in a build script
+- [KubeJS integration](English-KubeJS) -- Script-side registration, texture paths and common issues
+- [KubeJS API reference](English-KubeJS-API) -- Event object, material methods, mining levels and type mapping
+- [Java integration](English-Java) -- Declaration and lookup on the Java side, custom kinds and types
+- [Kinds and types reference](English-Types) -- Built-in kinds, naming patterns, texture layers and tags
+- [Assets and tinting](English-Assets) -- Models, blockstates, loot tables, tags, language and client tinting
 
 ## Getting started
 
@@ -31,7 +31,7 @@ MaterialEvents.register((event) => {
 })
 ```
 
-The product is registered as `material_core:chromium_ingot`. A missing texture falls back to the missing texture model; the path rules are in [KubeJS integration](kubejs/KubeJS).
+The product is registered as `material_core:chromium_ingot`. A missing texture falls back to the missing texture model; the path rules are in [KubeJS integration](English-KubeJS).
 
 ## Dependencies
 

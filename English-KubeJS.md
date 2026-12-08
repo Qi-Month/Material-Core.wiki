@@ -51,7 +51,7 @@ event.register("bronze")
 	.molten()
 ```
 
-The full list is in the [API reference](KubeJS-API); naming patterns and texture layers are in the [kinds and types reference](../materials/Types).
+The full list is in the [API reference](English-KubeJS-API); naming patterns and texture layers are in the [kinds and types reference](English-Types).
 
 A type with an overlay accepts a boolean to turn the highlight layer off:
 
@@ -123,7 +123,7 @@ event.register("chromium").destroy(6.0, 8.0)
 
 **Products do not show up in the creative tab.** Check the log for `Registered N materials` first. No line means the event never fired, so check the script location; a line with an unexpected count means duplicate material IDs, where the later definition is dropped and an error is logged.
 
-**Items show the missing texture.** The texture path and the layer names do not match; compare against the layer table in the [kinds and types reference](../materials/Types).
+**Items show the missing texture.** The texture path and the layer names do not match; compare against the layer table in the [kinds and types reference](English-Types).
 
 **A product method reports a missing function.** Product methods are defined on `MaterialDefinition` and returned by `register` or `create`; `setNamespace` and `setCreativeTab` return the event object.
 
