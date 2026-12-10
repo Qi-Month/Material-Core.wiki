@@ -16,7 +16,7 @@ repositories {
 
 ```groovy
 dependencies {
-	modImplementation fg.deobf("top.matcha:material-core:1.20.1-1.0.0")
+	modImplementation fg.deobf("top.matcha:material-core:1.0.0-1.20.1-forge")
 }
 ```
 
@@ -26,7 +26,7 @@ dependencies {
 
 访问 `https://maven.lirxowo.com/releases/top/matcha/material-core/maven-metadata.xml`, 读取 `release` 字段.
 
-版本号格式为 `<minecraft 版本>-<模组版本>`, 例如 `1.20.1-1.0.0`. 不同游戏版本共用同一条路径, 靠版本号前缀区分, 所以依赖必须带完整版本号.
+版本号格式为 `<模组版本>-<minecraft 版本>-<loader>`, 例如 `1.0.0-1.20.1-forge`. 不同游戏版本共用同一条路径, 靠版本号区分, 所以依赖必须带完整版本号.
 
 ## 4. 传递依赖
 
@@ -35,7 +35,7 @@ pom 中 KubeJS, Mekanism, JEI, Architectury 均为运行时作用域, 不参与�
 开发环境启动 (runClient / runServer) 时会解析这些运行时依赖, 需要它们所在的仓库. 缺少仓库时关闭传递:
 
 ```groovy
-modImplementation(fg.deobf("top.matcha:material-core:1.20.1-1.0.0")) {
+modImplementation(fg.deobf("top.matcha:material-core:1.0.0-1.20.1-forge")) {
 	transitive = false
 }
 ```
